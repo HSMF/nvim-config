@@ -100,6 +100,8 @@ local function editing_maps()
     map("v", "qq", '"cc<C-r>=<C-r>c<cr><esc>', { desc = "evaluate expression in place" })
     map("v", "qw", '"cy`>a = <C-r>=<C-r>c<cr><esc>', { desc = "evaluate expression" })
 
+    map("n", "<C-q>", '1Q*', { desc = "select next multicursor" })
+
     -- terminal
     map("t", "<c-w><c-w>", "<cmd>wincmd w<cr>")
     map("t", "<c-w>h", "<cmd>wincmd h<cr>")
